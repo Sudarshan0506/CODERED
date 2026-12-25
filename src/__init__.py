@@ -1,0 +1,1 @@
+"""CampusPulse core modules package."""

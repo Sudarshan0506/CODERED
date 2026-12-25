@@ -1,0 +1,12 @@
+{
+  "facilities@campuspulse.edu": {
+    "password_hash": "pbkdf2_sha256$120000$a1b2c3d4e5f60718293a4b5c6d7e8f90$1d85e8cc68c03bf1aed46a0849d6f5b7d0375ce05d72cffc7ef9b2fc68ba8af8",
+    "role": "Campus Energy Admin",
+    "display_name": "Facilities & Energy Admin"
+  },
+  "operations@campuspulse.edu": {
+    "password_hash": "pbkdf2_sha256$120000$0f1e2d3c4b5a69788796a5b4c3d2e1f0$5ca593637c4ce510614296218959c4b6a87ed92e6ddef68db57941960cb79935",
+    "role": "Operations Engineer",
+    "display_name": "Campus Operations Desk"
+  }
+}
